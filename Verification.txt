@@ -1,0 +1,29 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Checking Research.lean  SHA256 32278949313DF066D9F1C77EF3186524FAACB0EFDD21B84E8813DF1993962D02
+'RootSums.mainReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.matrixCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.shortInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.fromBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radicals.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.tableExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.divisorBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.numericBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.localComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.positiveWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.uniformEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.sameLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Unit.lean  SHA256 985613E3F598317C7951E61A89CF34EF98F0721B944192503FE6E5BC38DE0942
+Checking Complete.lean  SHA256 92ADEDAB242810141E1BD70D42B96D9383CCA454D012F1A74D279AE8A733F79C
+'RootSums.evaluate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'unitAsymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sharper.lean  SHA256 2AB836F456B81E069BAA540DFDD277A6727A0CC0ED95BFC2F5F4401CB90771D7
+'RootSums.subpowerGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootSums.transferError' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: RootSums.main, RootSums.subpowerGap and RootSums.transferError
